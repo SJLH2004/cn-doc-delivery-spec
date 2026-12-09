@@ -1,6 +1,7 @@
 # cn-doc-delivery-spec
 
 [![CI](https://github.com/SJLH2004/cn-doc-delivery-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/SJLH2004/cn-doc-delivery-spec/actions/workflows/ci.yml)
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 **中文正式文书 / 数据整理的交付规范：忠实原文、格式保真、可二次编辑。**
