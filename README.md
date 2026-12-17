@@ -6,6 +6,12 @@
 
 **中文正式文书 / 数据整理的交付规范：忠实原文、格式保真、可二次编辑。**
 
+### English overview
+
+A delivery spec for Chinese formal documents and data cleanup: stay faithful to the source,
+preserve formatting, third-person voice, fixed category order, and always deliver editable
+artifacts (`.docx` / `.xlsx` / scripts) — plus a pre-delivery checklist.
+
 写给「让 AI 帮忙处理正式材料」的场景。它约束的不是文采，而是**不出错**：
 不改写事实、不擅自改格式、不臆测空缺、交付物必须能继续编辑。
 
